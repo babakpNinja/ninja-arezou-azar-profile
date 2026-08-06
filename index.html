@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arezou Azar, PhD — FDA Regulatory Strategy for AI-Enabled Medical Devices</title>
+<meta name="description" content="Arezou Azar, PhD — regulatory and compliance executive. Named correspondent of record on four FDA submissions, including a De Novo that created a new device classification.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b1a2e; --ink-2:#132844; --paper:#f7f5f0; --paper-2:#fffdf9;
+    --gold:#b08d3f; --gold-lt:#d8bd7e; --teal:#2f7d78; --slate:#6b7a8d;
+    --line:rgba(11,26,46,.12); --sans:'Inter',system-ui,sans-serif; --serif:'Fraunces',Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;letter-spacing:-.01em;margin:0}
+  a{color:inherit}
+  .eyebrow{font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(247,245,240,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:20px}
+  nav .nm{font-family:var(--serif);font-size:17px;font-weight:600;white-space:nowrap}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px}
+  nav a{text-decoration:none;color:var(--ink-2);opacity:.75}
+  nav a:hover{opacity:1;color:var(--gold)}
+  .navcta{border:1px solid var(--ink);border-radius:999px;padding:8px 16px;font-size:13.5px;text-decoration:none;white-space:nowrap}
+  .navcta:hover{background:var(--ink);color:var(--paper-2)}
+
+  /* hero */
+  header{background:linear-gradient(160deg,var(--ink) 0%,#0d2340 55%,#123 100%);color:var(--paper-2);padding:76px 0 70px;position:relative;overflow:hidden}
+  header::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 340px at 82% 18%,rgba(176,141,63,.20),transparent 70%)}
+  .hero{position:relative;z-index:1;display:grid;grid-template-columns:1.35fr .65fr;gap:54px;align-items:center}
+  .hero h1{font-size:clamp(34px,5vw,58px);margin:14px 0 0}
+  .hero .cred{font-family:var(--sans);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt);margin-top:14px}
+  .hero .role{font-size:19px;color:#cfd9e6;margin:18px 0 0;max-width:36em}
+  .hero .pos{font-size:17px;color:#a9b8cb;margin:14px 0 0;max-width:34em}
+  /* The source headshot is a white-background studio cut-out, so it is framed on
+     an ivory panel — otherwise it reads as a stray white rectangle on the navy. */
+  .portrait{position:relative;max-width:320px;justify-self:end}
+  .portrait .frame{background:linear-gradient(180deg,#fffdf9,#efeade);border-radius:8px;padding:14px 14px 0;box-shadow:0 22px 50px rgba(0,0,0,.34)}
+  .portrait img{width:100%;height:auto;display:block;border-radius:5px}
+  .portrait::before{content:"";position:absolute;inset:-12px -12px auto auto;width:58%;height:58%;border-top:1px solid var(--gold);border-right:1px solid var(--gold);opacity:.6;border-radius:0 8px 0 0;pointer-events:none}
+  .portrait figcaption{margin:0;padding:11px 2px 13px;font-size:11.5px;letter-spacing:.05em;color:#7b7263;text-align:center}
+  .stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:36px;padding-top:26px;border-top:1px solid rgba(255,255,255,.16)}
+  .stat b{display:block;font-family:var(--serif);font-size:30px;color:var(--gold-lt);font-weight:600}
+  .stat span{font-size:13px;color:#9fb0c4;letter-spacing:.03em}
+
+  section{padding:76px 0}
+  section.alt{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .shead{max-width:62ch;margin-bottom:36px}
+  .shead h2{font-size:clamp(26px,3.4vw,38px);margin:12px 0 0}
+  .shead p{color:#4a5a6e;margin:14px 0 0}
+
+  /* evidence key */
+  .key{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px;margin-bottom:34px}
+  .kcard{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--slate);border-radius:5px;padding:16px 18px}
+  .kcard.gold{border-left-color:var(--gold)} .kcard.teal{border-left-color:var(--teal)}
+  .kcard b{display:block;font-size:14.5px;margin-bottom:6px}
+  .kcard p{margin:0;font-size:13.5px;color:#54637a;line-height:1.55}
+
+  /* filters */
+  .filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:30px;align-items:center}
+  .filters .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);margin-right:4px}
+  .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 15px;font:400 13.5px var(--sans);color:var(--ink-2);cursor:pointer;transition:.15s}
+  .chip:hover{border-color:var(--gold)}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper-2)}
+
+  /* timeline */
+  .tl{position:relative;padding-left:30px}
+  .tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:var(--line)}
+  .item{position:relative;padding:0 0 30px}
+  .item::before{content:"";position:absolute;left:-27px;top:16px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:2px solid var(--slate)}
+  .item.A::before{border-color:var(--gold);background:var(--gold)}
+  .item.C::before{border-color:var(--slate)}
+  .card{background:var(--paper-2);border:1px solid var(--line);border-radius:7px;padding:20px 22px;transition:.18s}
+  section.alt .card{background:var(--paper)}
+  .card:hover{box-shadow:0 5px 22px rgba(11,26,46,.07)}
+  .crow{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
+  .card h3{font-size:20px}
+  .kn{font:500 12.5px var(--sans);letter-spacing:.1em;color:var(--gold)}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+  .tag{font-size:12px;letter-spacing:.04em;background:rgba(11,26,46,.055);border-radius:4px;padding:4px 9px;color:#4a5a6e}
+  .tag.path{background:rgba(176,141,63,.14);color:#8a6d2b}
+  .card .sig{margin:14px 0 0;font-size:15px;color:#46566c}
+  .card .role{margin:10px 0 0;font-size:14.5px}
+  .card .role b{font-weight:600}
+  .caveat{margin:13px 0 0;padding:11px 13px;background:rgba(107,122,141,.09);border-radius:5px;font-size:13.5px;color:#4c5b6e}
+  .caveat b{color:var(--ink)}
+  .srcs{margin:14px 0 0;display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
+  .srcs a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(47,125,120,.34)}
+  .srcs a:hover{border-bottom-color:var(--teal)}
+  .badge{font:500 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:3px;white-space:nowrap}
+  .badge.A{background:rgba(176,141,63,.16);color:#8a6d2b}
+  .badge.B{background:rgba(47,125,120,.14);color:#1f5f5b}
+  .badge.C{background:rgba(107,122,141,.15);color:#54637a}
+  .empty{color:var(--slate);font-style:italic;padding:20px 0}
+
+  /* credit pull-quote */
+  .credit{background:var(--ink);color:var(--paper-2);border-radius:8px;padding:34px 38px;margin-top:8px}
+  .credit .q{font-family:var(--serif);font-size:clamp(21px,2.7vw,29px);line-height:1.35}
+  .credit .who{margin-top:16px;font-size:14.5px;color:var(--gold-lt)}
+  .credit .ctx{margin-top:6px;font-size:13.5px;color:#9fb0c4}
+  .credit a{color:var(--gold-lt)}
+
+  /* pillars */
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .pillar{background:var(--paper-2);border:1px solid var(--line);border-radius:7px;padding:24px}
+  .pillar h3{font-size:18.5px;margin-bottom:10px}
+  .pillar p{margin:0;font-size:15px;color:#46566c}
+  .pillar .ev{margin-top:14px;font-size:12.5px;color:var(--slate);border-top:1px solid var(--line);padding-top:11px}
+
+  /* dos */
+  .tabs{display:flex;gap:8px;margin-bottom:26px}
+  .tab{border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 20px;font:500 14px var(--sans);cursor:pointer;color:var(--ink-2)}
+  .tab[aria-selected="true"]{background:var(--ink);color:var(--paper-2);border-color:var(--ink)}
+  .adv{display:grid;gap:14px}
+  .advice{background:var(--paper-2);border:1px solid var(--line);border-radius:7px;padding:20px 22px;display:grid;grid-template-columns:26px 1fr;gap:16px;align-items:start}
+  section.alt .advice{background:var(--paper)}
+  .advice .mk{font-family:var(--serif);font-size:22px;line-height:1;color:var(--gold)}
+  .advice.no .mk{color:#a4553f}
+  .advice h4{margin:0;font:600 17px/1.35 var(--sans)}
+  .advice p{margin:9px 0 0;font-size:15px;color:#46566c}
+  .advice .ev{margin-top:11px;font-size:12.5px;color:var(--slate)}
+
+  /* speaking */
+  .talk{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:130px 1fr;gap:22px}
+  .talk .d{font:500 13px var(--sans);color:var(--gold);letter-spacing:.06em}
+  .talk h3{font-size:18px}
+  .talk p{margin:8px 0 0;font-size:15px;color:#46566c}
+  .talk a{font-size:13px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(47,125,120,.34)}
+
+  /* method + unverified */
+  .method{background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:28px 30px}
+  .method h3{font-size:19px}
+  .method ol{margin:14px 0 0;padding-left:20px;font-size:14.5px;color:#46566c}
+  .method li{margin-bottom:9px}
+
+  /* cta */
+  footer{background:var(--ink);color:var(--paper-2);padding:74px 0 40px}
+  footer h2{font-size:clamp(26px,3.6vw,40px);max-width:24ch}
+  footer p{color:#a9b8cb;max-width:52ch;margin:18px 0 0}
+  .btn{display:inline-block;margin-top:28px;background:var(--gold);color:#1a1408;text-decoration:none;font:600 15px var(--sans);padding:15px 30px;border-radius:999px}
+  .btn:hover{background:var(--gold-lt)}
+  .fnote{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;color:#8798ad;max-width:80ch}
+  .fnote a{color:#b9c6d6}
+
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr;gap:34px}
+    .portrait{max-width:280px}
+    nav ul{display:none}
+    .talk{grid-template-columns:1fr;gap:6px}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <span class="nm">Arezou Azar, <span style="color:var(--gold)">PhD</span></span>
+  <ul>
+    <li><a href="#record">Track record</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#working">Working with her</a></li>
+    <li><a href="#speaking">Speaking</a></li>
+  </ul>
+  <a class="navcta" href="#engage">Engage</a>
+</div></nav>
+
+<header><div class="wrap hero">
+  <div>
+    <span class="eyebrow">Regulatory &amp; Compliance Executive</span>
+    <h1 id="hname">Arezou Azar, PhD</h1>
+    <div class="cred" id="hcred"></div>
+    <p class="role" id="hrole"></p>
+    <p class="pos" id="hpos"></p>
+    <div class="stats">
+      <div class="stat"><b id="s1">—</b><span>FDA decisions naming her<br>as correspondent of record</span></div>
+      <div class="stat"><b id="s2">—</b><span>De Novo classifications<br>(new regulation created)</span></div>
+      <div class="stat"><b>2018–2026</b><span>Span of cleared devices<br>on the public record</span></div>
+    </div>
+  </div>
+  <figure class="portrait">
+    <div class="frame"><img src="static/arezou.jpg" alt="Portrait of Arezou Azar, PhD" width="900" height="900">
+      <figcaption>Cardiosense leadership portrait</figcaption></div>
+  </figure>
+</div></header>
+
+<section id="record">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow">The evidence</span>
+      <h2>Clearance track record</h2>
+      <p>Every entry below is traceable to a primary source. Because FDA records name submitting <em>companies</em> — and, on the decision letter, a single correspondent of record — each entry is graded by how directly the evidence ties to her personally. Nothing here is inferred from tenure overlap alone.</p>
+    </div>
+    <div class="key" id="key"></div>
+    <div class="filters" id="filters"></div>
+    <div class="tl" id="timeline"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="shead"><span class="eyebrow">Attributed by a peer</span><h2>What a co-founder says</h2></div>
+    <div class="credit" id="credit"></div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="wrap">
+    <div class="shead"><span class="eyebrow">Where she is strongest</span><h2>Expertise pillars</h2>
+      <p>Each pillar names the evidence it rests on, so you can judge it yourself.</p></div>
+    <div class="grid3" id="pillars"></div>
+  </div>
+</section>
+
+<section class="alt" id="working">
+  <div class="wrap">
+    <div class="shead"><span class="eyebrow">Practical</span><h2>Working with her</h2>
+      <p>Derived from her public writing, talks and documented scope of work — not from invented personality traits. Each item says what it was inferred from.</p></div>
+    <div class="tabs">
+      <button class="tab" id="tab-do" aria-selected="true">Do</button>
+      <button class="tab" id="tab-dont" aria-selected="false">Don't</button>
+    </div>
+    <div class="adv" id="advice"></div>
+  </div>
+</section>
+
+<section id="speaking">
+  <div class="wrap">
+    <div class="shead"><span class="eyebrow">Public voice</span><h2>Speaking &amp; commentary</h2></div>
+    <div id="talks"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="shead"><span class="eyebrow">Diligence</span><h2>How this was built — and what is <em>not</em> claimed</h2></div>
+    <div class="method">
+      <h3>Method</h3>
+      <ol>
+        <li>Queried the openFDA 510(k)/De Novo API by <code>contact</code> name and by every company she has been associated with, then read the FDA decision letters themselves.</li>
+        <li>Kept only what a primary source supports, and graded each claim A / B / C by directness of evidence.</li>
+        <li>Deliberately excluded clearances that merely happened at a company during her time there — a common way these profiles inflate.</li>
+      </ol>
+      <h3 style="margin-top:26px">Not claimed</h3>
+      <ol id="unverified"></ol>
+    </div>
+  </div>
+</section>
+
+<footer id="engage"><div class="wrap">
+  <span class="eyebrow">Engagements</span>
+  <h2>For teams taking an AI-enabled device to the FDA</h2>
+  <p>Most useful before the design freeze: novel-pathway strategy (De Novo, Breakthrough, TAP), AI/ML validation and evidence planning, and global launch readiness beyond the clearance letter.</p>
+  <a class="btn" id="cta" href="#">Contact via LinkedIn →</a>
+  <p class="fnote">
+    Independently compiled profile, built from public primary sources: the openFDA device API, FDA decision letters on accessdata.fda.gov, the Cardiosense leadership page, and named public statements. Figures and dates reflect the public record as of 6 August 2026. Portrait courtesy of cardiosense.com. This page is not a statement of availability for consulting work, and any claim graded B or C is presented as attributed rather than independently verified.
+  </p>
+</div></footer>
+
+<script>
+let D = null, tier = "all", mode = "do";
+
+fetch("data.json").then(r => r.json()).then(d => { D = d; render(); });
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;" }[c]));
+const fmt = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { day:"numeric", month:"short", year:"numeric" });
+
+function render(){
+  const p = D.person;
+  document.getElementById("hcred").textContent = p.credentials;
+  document.getElementById("hrole").textContent = p.title;
+  document.getElementById("hpos").textContent = p.positioning;
+  document.getElementById("cta").href = p.linkedin;
+
+  const tierA = D.clearances.filter(c => c.tier === "A");
+  document.getElementById("s1").textContent = tierA.length;
+  document.getElementById("s2").textContent = D.clearances.filter(c => c.pathway === "De Novo" && c.tier === "A").length;
+
+  // evidence key
+  document.getElementById("key").innerHTML = Object.entries(D.attribution_tiers).map(([k, t]) =>
+    `<div class="kcard ${t.colour === "gold" ? "gold" : t.colour === "teal" ? "teal" : ""}">
+       <b>Tier ${k} — ${esc(t.label)}</b><p>${esc(t.meaning)}</p></div>`).join("");
+
+  // filters
+  const paths = [...new Set(D.clearances.map(c => c.pathway))];
+  document.getElementById("filters").innerHTML =
+    `<span class="lbl">Filter</span>` +
+    [["all","All submissions"],["A","Tier A only — named by FDA"]].concat(paths.map(p => [p, p]))
+      .map(([v, l]) => `<button class="chip" data-f="${esc(v)}" aria-pressed="${v === tier}">${esc(l)}</button>`).join("");
+  document.querySelectorAll("#filters .chip").forEach(b =>
+    b.onclick = () => { tier = b.dataset.f; render(); });
+
+  // timeline
+  const list = D.clearances
+    .filter(c => tier === "all" || c.tier === tier || c.pathway === tier)
+    .sort((a, b) => b.date.localeCompare(a.date));
+  document.getElementById("timeline").innerHTML = list.length ? list.map(c => `
+    <div class="item ${c.tier}">
+      <div class="card">
+        <div class="crow">
+          <div><span class="kn">${esc(c.id)}</span><h3>${esc(c.device)}</h3></div>
+          <span class="badge ${c.tier}">Tier ${c.tier}</span>
+        </div>
+        <div class="meta">
+          <span class="tag path">${esc(c.pathway)}</span>
+          <span class="tag">${esc(c.company)}</span>
+          <span class="tag">${fmt(c.date)}</span>
+          <span class="tag">Product code ${esc(c.product_code)}</span>
+          <span class="tag">${esc(c.regulation)}</span>
+        </div>
+        <p class="role">Role on record: <b>${esc(c.role_on_record)}</b></p>
+        <p class="sig">${esc(c.significance)}</p>
+        ${c.caveat ? `<p class="caveat"><b>Attribution caveat.</b> ${esc(c.caveat)}</p>` : ""}
+        <div class="srcs">${c.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>
+      </div>
+    </div>`).join("") : `<p class="empty">No submissions match that filter.</p>`;
+
+  // third-party credit
+  const t = D.third_party_credit;
+  document.getElementById("credit").innerHTML =
+    `<p class="q">“…${esc(t.quote)}…”</p>
+     <p class="who">— ${esc(t.who)}</p>
+     <p class="ctx">${esc(t.context)} <a href="${esc(t.url)}" target="_blank" rel="noopener">View post ↗</a></p>`;
+
+  document.getElementById("pillars").innerHTML = D.pillars.map(p =>
+    `<div class="pillar"><h3>${esc(p.title)}</h3><p>${esc(p.body)}</p>
+      <div class="ev">Evidence: ${esc(p.evidence)}</div></div>`).join("");
+
+  document.getElementById("talks").innerHTML = D.speaking.map(s =>
+    `<div class="talk"><div class="d">${fmt(s.date)}</div>
+      <div><h3>${esc(s.title)}</h3><p>${esc(s.venue)} — ${esc(s.detail)}</p>
+      <p><a href="${esc(s.url)}" target="_blank" rel="noopener">Source ↗</a></p></div></div>`).join("");
+
+  document.getElementById("unverified").innerHTML = D.unverified.map(u => `<li>${esc(u)}</li>`).join("");
+  renderAdvice();
+}
+
+function renderAdvice(){
+  const items = mode === "do" ? D.dos : D.donts;
+  document.getElementById("advice").innerHTML = items.map(i =>
+    `<div class="advice ${mode === "do" ? "" : "no"}">
+      <div class="mk">${mode === "do" ? "✓" : "✕"}</div>
+      <div><h4>${esc(i.point)}</h4><p>${esc(i.why)}</p>
+      <div class="ev">Inferred from: ${esc(i.inferred_from)}</div></div>
+    </div>`).join("");
+  document.getElementById("tab-do").setAttribute("aria-selected", mode === "do");
+  document.getElementById("tab-dont").setAttribute("aria-selected", mode === "dont");
+}
+document.getElementById("tab-do").onclick = () => { mode = "do"; renderAdvice(); };
+document.getElementById("tab-dont").onclick = () => { mode = "dont"; renderAdvice(); };
+</script>
+</body>
+</html>

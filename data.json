@@ -1,0 +1,251 @@
+{
+  "person": {
+    "name": "Arezou Azar, PhD",
+    "credentials": "PhD, PMP, CSM",
+    "title": "Chief Regulatory and Compliance Officer, Cardiosense",
+    "title_note": "Title as recorded on the FDA De Novo decision letter DEN250057 (22 May 2026). The Cardiosense about-us page still lists her earlier title, Vice President, Compliance & Program Management.",
+    "linkedin": "https://www.linkedin.com/in/arezouazar",
+    "positioning": "Regulatory strategy for AI/ML-enabled medical devices — from novel-pathway De Novo classifications to consumer-scale global launches.",
+    "education": [
+      "PhD, Biomedical Engineering (Machine Learning in Health)",
+      "MSc, Electrical Engineering (Signal & Image Processing)",
+      "BSc, Computer Science"
+    ]
+  },
+  "attribution_tiers": {
+    "A": {
+      "label": "Named on the FDA decision",
+      "meaning": "FDA addressed the decision letter to her by name as the submission's correspondent of record, and openFDA lists her in the contact field. This is documentary evidence from FDA itself — the strongest tier available for an individual.",
+      "colour": "gold"
+    },
+    "B": {
+      "label": "Credited by a named third party",
+      "meaning": "A named individual (not her, not a marketing page) publicly credits her contribution.",
+      "colour": "teal"
+    },
+    "C": {
+      "label": "Stated in her official bio",
+      "meaning": "Asserted by her employer's leadership page or her own profile. Dates are consistent with the FDA record, but FDA documents do not name her — large-company submissions are usually filed through an external regulatory correspondent. Presented as her stated role, not as independently verified.",
+      "colour": "slate"
+    }
+  },
+  "clearances": [
+    {
+      "id": "DEN250057",
+      "tier": "A",
+      "device": "PCWP Analysis Software",
+      "company": "Cardiosense, Inc.",
+      "pathway": "De Novo",
+      "date": "2026-05-22",
+      "product_code": "SIF",
+      "regulation": "21 CFR 870.1150",
+      "regulation_name": "Software device system for estimation of cardiac pressures",
+      "role_on_record": "Chief Regulatory and Compliance Officer",
+      "significance": "A De Novo creates a brand-new device classification where no predicate exists. This one established 21 CFR 870.1150 — a regulation that did not exist before this submission. First noninvasive, AI-based estimation of pulmonary capillary wedge pressure.",
+      "sources": [
+        {"label": "FDA decision letter (PDF)", "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/DEN250057.pdf"},
+        {"label": "openFDA record", "url": "https://api.fda.gov/device/510k.json?search=k_number:%22DEN250057%22"}
+      ]
+    },
+    {
+      "id": "K243566",
+      "tier": "A",
+      "device": "CardioTag",
+      "company": "Cardiosense, Inc.",
+      "pathway": "510(k) Traditional",
+      "date": "2025-07-22",
+      "product_code": "DXR",
+      "regulation": "21 CFR 870.2320",
+      "regulation_name": "Ballistocardiograph",
+      "role_on_record": "VP, Compliance",
+      "significance": "Wireless multi-signal cardiac sensor — the hardware platform underpinning the company's AI models.",
+      "sources": [
+        {"label": "FDA decision letter (PDF)", "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243566.pdf"},
+        {"label": "FDA 510(k) database", "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243566"}
+      ]
+    },
+    {
+      "id": "K212112",
+      "tier": "A",
+      "device": "Cardiologs Holter Platform",
+      "company": "Cardiologs Technologies",
+      "pathway": "510(k) Traditional",
+      "date": "2021-11-18",
+      "product_code": "DPS",
+      "regulation": "21 CFR 870.2340",
+      "regulation_name": "Electrocardiograph",
+      "role_on_record": "Correspondent (Chief Compliance Officer)",
+      "significance": "Deep-learning ECG analysis at Holter scale; cleared while she was Chief Compliance Officer. Cardiologs was later acquired by Philips.",
+      "sources": [
+        {"label": "FDA 510(k) database", "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K212112"}
+      ]
+    },
+    {
+      "id": "K200776",
+      "tier": "A",
+      "device": "Eko CORE",
+      "company": "Eko Devices, Inc.",
+      "pathway": "510(k) Traditional",
+      "date": "2020-04-06",
+      "product_code": "DQD",
+      "regulation": "21 CFR 870.1875",
+      "regulation_name": "Stethoscope",
+      "role_on_record": "Sr. Director, Regulatory Affairs",
+      "significance": "Digital stethoscope platform. Cleared in the opening weeks of the COVID-19 disruption, when FDA review capacity was under acute strain.",
+      "sources": [
+        {"label": "FDA 510(k) database", "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K200776"}
+      ]
+    },
+    {
+      "id": "DEN180044",
+      "tier": "C",
+      "device": "ECG App (Apple Watch)",
+      "company": "Apple, Inc.",
+      "pathway": "De Novo",
+      "date": "2018-09-11",
+      "product_code": "QDA",
+      "regulation": "21 CFR 870.2345",
+      "regulation_name": "Electrocardiograph software for over-the-counter use",
+      "role_on_record": "Global Head of Regulatory & Quality, Apple Health (per her bio)",
+      "significance": "The first ECG feature on Apple Watch — an AI-adjacent medical device shipped at consumer scale. Her Cardiosense bio states she led this clearance and worldwide launch.",
+      "caveat": "FDA's correspondent of record for DEN180042/DEN180044 was Donna-Bea Tillman, an external regulatory consultant — routine for Apple. FDA documents therefore do not name Dr. Azar; this entry rests on her bio.",
+      "sources": [
+        {"label": "openFDA record", "url": "https://api.fda.gov/device/510k.json?search=k_number:%22DEN180044%22"},
+        {"label": "Cardiosense leadership bio", "url": "https://cardiosense.com/about-us/"}
+      ]
+    },
+    {
+      "id": "DEN180042",
+      "tier": "C",
+      "device": "Irregular Rhythm Notification Feature (Apple Watch)",
+      "company": "Apple, Inc.",
+      "pathway": "De Novo",
+      "date": "2018-09-11",
+      "product_code": "QDB",
+      "regulation": "21 CFR 870.2790",
+      "regulation_name": "Photoplethysmograph analysis software for over-the-counter use",
+      "role_on_record": "Global Head of Regulatory & Quality, Apple Health (per her bio)",
+      "significance": "Granted the same day as the ECG App, forming the Apple Watch cardiac feature set.",
+      "caveat": "Same caveat as DEN180044 — correspondent of record was an external consultant.",
+      "sources": [
+        {"label": "openFDA record", "url": "https://api.fda.gov/device/510k.json?search=k_number:%22DEN180042%22"},
+        {"label": "Cardiosense leadership bio", "url": "https://cardiosense.com/about-us/"}
+      ]
+    }
+  ],
+  "third_party_credit": {
+    "tier": "B",
+    "quote": "regulatory strategy and leadership from Arezou Azar",
+    "who": "Omer Inan, PhD — co-founder & Chief Scientific Officer, Cardiosense",
+    "context": "Public LinkedIn post announcing the DEN250057 De Novo classification.",
+    "url": "https://www.linkedin.com/posts/omer-inan-3418a824_a-huge-milestone-for-the-entire-cardiosense-activity-7465561804589449217-SpMc"
+  },
+  "pillars": [
+    {
+      "title": "Novel-pathway strategy",
+      "body": "De Novo, Breakthrough Device Designation and FDA TAP — the routes taken when no predicate exists. DEN250057 established a new regulation (21 CFR 870.1150) rather than fitting into an old one.",
+      "evidence": "DEN250057; her bio's stated expertise in De Novo, BDD and TAP."
+    },
+    {
+      "title": "AI/ML-enabled SaMD",
+      "body": "Algorithm validation, clinical study design and evidence generation for software as a medical device — the part of an AI submission that reviewers actually push back on.",
+      "evidence": "Cardiosense bio; deep-learning ECG (K212112) and PCWP estimation (DEN250057)."
+    },
+    {
+      "title": "Consumer-scale launches",
+      "body": "Regulatory clearance is one thing; shipping a cleared medical feature to millions of wrists under global regimes is another.",
+      "evidence": "Bio: Global Head of Regulatory & Quality, Apple Health — Apple Watch's first ECG feature."
+    },
+    {
+      "title": "Regulator's-eye view",
+      "body": "A former Fellow at FDA's Center for Devices and Radiological Health — she has read submissions from the reviewer's side of the desk.",
+      "evidence": "Cardiosense leadership bio."
+    },
+    {
+      "title": "Quality systems & global reach",
+      "body": "QMS build-out plus EU MDR and international submissions, so a US clearance is not a dead end outside the US.",
+      "evidence": "Cardiosense leadership bio."
+    },
+    {
+      "title": "Programme management at scale",
+      "body": "PMP and CSM certified, leading cross-functional regulatory, clinical, quality and human-factors teams as one programme.",
+      "evidence": "Post-nominals in her own byline; role scope at Cardiosense."
+    }
+  ],
+  "speaking": [
+    {
+      "title": "Signals from the Source: Navigating FDA's TAP Program and Emerging Regulatory Trends",
+      "venue": "MedTech Innovator Radar Forum 2026",
+      "date": "2026-04-07",
+      "detail": "Speaker and moderator, on a panel with April K. Marrone, Associate Director of FDA's Total Product Life Cycle Advisory Program (TAP).",
+      "url": "https://www.linkedin.com/posts/cardiosense_medtech-fda-regulatoryaffairs-activity-7447317207790809089-DkT1"
+    },
+    {
+      "title": "On FDA's TAP programme",
+      "venue": "Written commentary",
+      "date": "2026",
+      "detail": "“The FDA's Total Product Life Cycle Advisory Program (TAP) is reshaping how innovators engage with regulators — earlier, more collaboratively.”",
+      "url": "https://www.linkedin.com/posts/arezouazar_medtech-fda-regulatoryaffairs-activity-7447052628494123008-zmHN"
+    }
+  ],
+  "dos": [
+    {
+      "point": "Bring her in before the design freeze, not after",
+      "why": "Her public position on TAP is that FDA engagement should happen “earlier, more collaboratively.” Someone who argues for early regulator contact will find a late-stage hand-off frustrating and expensive.",
+      "inferred_from": "Her written commentary on TAP; her Radar Forum 2026 panel topic."
+    },
+    {
+      "point": "Come with the evidence, not the conclusion",
+      "why": "A De Novo is won on validation data and a defensible benefit-risk argument. Her stated expertise centres on algorithm validation, clinical study design and evidence generation.",
+      "inferred_from": "Cardiosense bio; the nature of DEN250057."
+    },
+    {
+      "point": "Talk to her as a technical peer",
+      "why": "PhD in ML for health, MSc in signal & image processing, BSc in computer science. She can read your model architecture and your validation protocol — simplifying the science for her wastes the meeting.",
+      "inferred_from": "Her stated degrees."
+    },
+    {
+      "point": "Give her the whole programme, not a document request",
+      "why": "At Cardiosense she describes owning regulatory, clinical, quality and human factors/systems engineering together. Her leverage comes from running them as one plan.",
+      "inferred_from": "Her own LinkedIn description of her Cardiosense remit; PMP/CSM certification."
+    },
+    {
+      "point": "Plan for ex-US from the start",
+      "why": "EU MDR and international submissions are explicitly in her scope; retrofitting global requirements after a US clearance is the expensive order of operations.",
+      "inferred_from": "Cardiosense bio."
+    }
+  ],
+  "donts": [
+    {
+      "point": "Don't ask her to overstate what the data supports",
+      "why": "Her name — not just the company's — is on the FDA decision letters for four submissions. Personal accountability of that kind does not bend for a marketing claim.",
+      "inferred_from": "She is the named correspondent of record on K200776, K212112, K243566 and DEN250057."
+    },
+    {
+      "point": "Don't assume a novel AI device can be squeezed into a predicate",
+      "why": "She has taken the harder route when the easier one didn't fit: DEN250057 created a new regulation rather than stretching an existing classification.",
+      "inferred_from": "DEN250057 established 21 CFR 870.1150."
+    },
+    {
+      "point": "Don't treat regulatory as a gate at the end",
+      "why": "The whole thrust of her public commentary is regulatory as a strategy input, not a compliance checkpoint.",
+      "inferred_from": "Her TAP commentary and panel work."
+    },
+    {
+      "point": "Don't confuse a clearance with a launch",
+      "why": "Her consumer-scale experience is specifically about what happens after the letter arrives — worldwide launch under multiple regimes.",
+      "inferred_from": "Bio: led FDA clearance and worldwide launch of Apple Watch's first ECG feature."
+    },
+    {
+      "point": "Don't spring a submission timeline on her",
+      "why": "Her scope pairs regulatory with clinical evidence generation, which has irreducible lead times. A date chosen backwards from a board meeting is the one thing the evidence cannot absorb.",
+      "inferred_from": "Scope of her role; PMP-certified programme management."
+    }
+  ],
+  "unverified": [
+    "Exact start and end dates for her roles at Apple, Verily/Google, AliveCor and Eko Devices. Her tenure is documented by employer bios and an FDA letter date, but no primary source gives a full date range, so no clearance is attributed to her on tenure-overlap grounds alone.",
+    "Her specific personal contribution to the two Apple De Novos. Her bio states she led the clearance and launch; FDA's correspondent of record was an external consultant. Shown as Tier C.",
+    "Patent count and peer-reviewed publication list — not separately verified, so no numbers are claimed here.",
+    "Whether she takes external advisory or consulting engagements at all. The call-to-action routes through her LinkedIn rather than asserting availability."
+  ]
+}
